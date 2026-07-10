@@ -1,0 +1,5 @@
+# OzonMonitorDashboard 依賴套件
+# 安裝方式：pip install -r requirements.txt
+
+pandas>=1.5.0
+matplotlib>=3.5.0

@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Output files
+output/*.png
+output/*.csv
+
+# Data files (keep templates only)
+data/*.csv
+!data/data-collection-template.csv
+
+# CSV sample data (test files)
+CSV/*.csv
+
+# Generated reports
+docs/reports/*.txt
+docs/reports/*.csv
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Logs
+*.log
+
+# Local config
+*.local
+config.json
+settings.json
